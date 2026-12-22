@@ -18,11 +18,21 @@
   <img src="https://img.youtube.com/vi/5Zt2fkiAR80/maxresdefault.jpg" alt="Video auf YouTube ansehen" width="80%">
 </a>
 
-## Animations
+## Stress Animations
 
 <table>
   <tr>
-    <td align="center"><img src="assets/gifs/des_glock_stress_1.gif" alt="Glock Stress" width="260"><br>Glock Stress</td>
+    <td align="center"><img src="assets/gifs/des_glock_stress_1.gif" alt="Glock Stress1" width="260"><br></td>
+    <td align="center"><img src="assets/gifs/des_glock_stress_2.gif" alt="Glock Stress2" width="260"><br></td>
+    <td align="center"><img src="assets/gifs/des_glock_stress_3.gif" alt="Glock Stress3" width="260"><br></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/gifs/des_glock_stress_1.gif" alt="Glock Stress1" width="260"><br></td>
+    <td align="center"><img src="assets/gifs/des_glock_stress_2.gif" alt="Glock Stress2" width="260"><br></td>
+    <td align="center"><img src="assets/gifs/des_glock_stress_3.gif" alt="Glock Stress3" width="260"><br></td>
   </tr>
 </table>
 
