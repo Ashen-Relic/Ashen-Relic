@@ -95,10 +95,10 @@ This feature isn't finished yet and may still look a bit rough around the edges!
 ## Contributors
 
 <a href="https://github.com/desurvivor">
-  <img src="https://github.com/desurvivor.png" alt="desurvivor" width="64">
+  <img src="https://wsrv.nl/?url=github.com/desurvivor.png&w=128&h=128&fit=cover&mask=circle&output=png" alt="desurvivor" width="64">
 </a>
 <a href="https://github.com/google-gemini">
-  <img src="https://github.com/google-gemini.png" alt="Google Gemini" width="64">
+  <img src="https://wsrv.nl/?url=github.com/google-gemini.png&w=128&h=128&fit=cover&mask=circle&output=png" alt="Google Gemini" width="64">
 </a>
 
 </div>
