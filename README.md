@@ -53,6 +53,26 @@ Any visible pixel color issues are due to the GIF converter!
 
 There is no ammo HUD. Not sure if you still have ammo? Check yourself!
 
+## Ragdoll Physik & Bullet Impact
+
+https://github.com/user-attachments/assets/25360bc9-3a25-4908-a3b8-297eb484a551
+
+*The way the weapon is held has been improved!
+
+## All current Fractions
+
+Canada / Germany / Ukraine / USA
+
+<img width="2548" height="1362" alt="image" src="https://github.com/user-attachments/assets/7b363f7f-d744-4698-ab60-0485da9aca69" />
+<img width="2545" height="1360" alt="image" src="https://github.com/user-attachments/assets/99678751-1f0a-4f11-8a08-fda029cc2d8e" />
+
+## FPV Drones (Perk)
+
+This feature isn't finished yet and may still look a bit rough around the edges!
+<img width="800" height="450" alt="des_fpv_drone_short" src="https://github.com/user-attachments/assets/0471859a-c05d-4898-b89e-a146634c2c96" />
+
+
+
 ## Built With
 
 | Component | Technology |
