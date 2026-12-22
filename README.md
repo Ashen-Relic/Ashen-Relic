@@ -36,6 +36,19 @@
   </tr>
 </table>
 
+and many more animations and variations... more than we could show here. Any visible pixel color issues are due to the GIF!
+
+## Ammunition Amount Inspection
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/gifs/des_kar_ammocheck.gif" alt="Kar Ammo Check" width="260"><br></td>
+    <td align="center"><img src="assets/gifs/des_glock_ammocheck.gif" alt="Glock Ammo Check" width="260"><br></td>
+  </tr>
+</table>
+
+There is no ammo HUD. Not sure if you still have ammo? Check yourself!
+
 ## Built With
 
 | Component | Technology |
@@ -53,7 +66,7 @@
 | <img src="https://cdn.modrinth.com/data/SzzJttH8/fd27766d2bb8390d284696b1dbd358f87e081439_96.webp" alt="TACZ Icon" width="48"> | **[TaCZ] Timeless and Classics Zero** | Gun mod | [GitHub](https://github.com/MCModderAnchor/TACZ) |
 | <img src="https://cdn.modrinth.com/data/GchcoXML/09ef853cdfd3d467dead4faef37102535a2185d5_96.webp" alt="Oculus Icon" width="48"> | **Oculus** | Shader support | [GitHub](https://github.com/Asek3/Oculus) |
 | <img src="https://cdn.modrinth.com/data/sk9rgfiA/55f9c50284f8abbbe2a485abfd6a16209201e451_96.webp" alt="Embeddium Icon" width="48"> | **Embeddium** | Performance mod | [GitHub](https://github.com/FiniteReality/embeddium) |
-| <img src="https://github.com/google-gemini.png" alt="Gemini Logo" width="48"> | **Google Gemini** | AI | [GitHub](https://github.com/googleapis/js-genai) |
+| <img src="https://github.com/google-gemini.png" alt="Gemini Logo" width="48"> | **Google Gemini** | Google AI | [GitHub](https://github.com/googleapis/js-genai) |
 
 ## Contributors
 
