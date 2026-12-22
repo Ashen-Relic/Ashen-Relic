@@ -20,6 +20,8 @@
 
 ## Stress Animations
 
+Any visible pixel color issues are due to the GIF converter!
+
 <table>
   <tr>
     <td align="center"><img src="assets/gifs/des_glock_stress_1.gif" alt="Glock Stress1" width="260"><br></td>
@@ -36,9 +38,11 @@
   </tr>
 </table>
 
-and many more animations and variations... more than we could show here. Any visible pixel color issues are due to the GIF!
+and many more animations and variations... more than we could show here.
 
 ## Ammunition Amount Inspection
+
+Any visible pixel color issues are due to the GIF converter!
 
 <table>
   <tr>
