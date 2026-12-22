@@ -30,9 +30,9 @@
 
 <table>
   <tr>
-    <td align="center"><img src="assets/gifs/des_glock_stress_1.gif" alt="Glock Stress1" width="260"><br></td>
-    <td align="center"><img src="assets/gifs/des_glock_stress_2.gif" alt="Glock Stress2" width="260"><br></td>
-    <td align="center"><img src="assets/gifs/des_glock_stress_3.gif" alt="Glock Stress3" width="260"><br></td>
+    <td align="center"><img src="assets/gifs/des_kar_stress_1.gif" alt="Kar Stress1" width="260"><br></td>
+    <td align="center"><img src="assets/gifs/des_kar_stress_2.gif" alt="Kar Stress2" width="260"><br></td>
+    <td align="center"><img src="assets/gifs/des_kar_stress_3.gif" alt="Kar Stress3" width="260"><br></td>
   </tr>
 </table>
 
