@@ -92,13 +92,4 @@ This feature isn't finished yet and may still look a bit rough around the edges!
 | <img src="https://cdn.modrinth.com/data/sk9rgfiA/55f9c50284f8abbbe2a485abfd6a16209201e451_96.webp" alt="Embeddium Icon" width="48"> | **Embeddium** | Performance mod | [GitHub](https://github.com/FiniteReality/embeddium) |
 | <img src="https://github.com/google-gemini.png" alt="Gemini Logo" width="48"> | **Google Gemini** | Google AI | [GitHub](https://github.com/googleapis/js-genai) |
 
-## Contributors
-
-<a href="https://github.com/desurvivor">
-  <img src="https://wsrv.nl/?url=github.com/desurvivor.png&w=128&h=128&fit=cover&mask=circle&output=png" alt="desurvivor" width="64">
-</a>
-<a href="https://github.com/google-gemini">
-  <img src="https://wsrv.nl/?url=github.com/google-gemini.png&w=128&h=128&fit=cover&mask=circle&output=png" alt="Google Gemini" width="64">
-</a>
-
 </div>
