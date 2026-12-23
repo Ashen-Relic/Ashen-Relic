@@ -53,7 +53,7 @@ Any visible pixel color issues are due to the GIF converter!
 
 There is no ammo HUD. Not sure if you still have ammo? Check yourself!
 
-## Ragdoll Physik & Bullet Impact
+## Ragdoll Physic & Bullet Impact
 
 https://github.com/user-attachments/assets/25360bc9-3a25-4908-a3b8-297eb484a551
 
